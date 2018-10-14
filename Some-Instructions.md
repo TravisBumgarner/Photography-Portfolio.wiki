@@ -1,6 +1,6 @@
 # Django
 
-Restart: `sudo systemctl restart gunicorn`
+Restart Django App: `sudo systemctl restart gunicorn`
 
 # Node
 
@@ -9,7 +9,7 @@ Restart `pm2 restart app`
 # NGinx
 
 Config: `/etc/nginx/sites-available`
-Restart: `sudo systemctl restart 
+Restart: `sudo systemctl restart` 
 
 # Nginx, Node, and PM2
 
